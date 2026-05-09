@@ -18,10 +18,9 @@ body {
 
 .cable {
     background-color: black;
-    width: 14px;
-    height: 150px;
+    width: 10px;
+    height: 130px;
 }
-
 
 
 .button-container {
@@ -30,10 +29,12 @@ body {
     justify-content: center;
     align-items: center;
     background-color: black;
-    height: 18rem;
+    min-height: 18rem;
+    height: auto;
     width: 9rem;
     padding: 30px;
-    gap: 25px
+    gap: 25px;
+    border-radius: 10px;
 } 
 
 .btn {
@@ -41,6 +42,7 @@ body {
     border-radius: 50%;
     cursor: pointer;
     border: none;
+    transition: box-shadow 0.3s ease;
 }
 
 .red{
@@ -68,7 +70,35 @@ body {
 }
 
 .alternate {
-    cursor: pointer;
     margin-top: 20px;
-    padding: 10px 30px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.alternate:hover {
+    background-color: #0056b3;
+}
+
+.add-purple {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: purple;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.purple {
+    background-color: purple;   
+}
+
+.purpleActive {
+    box-shadow: 1px -1px 14px 16px rgb(128, 0, 128);
 }
